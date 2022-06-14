@@ -5,12 +5,12 @@
 > مرحله اول وارد این لینک شوید 
 https://account.riotgames.com/
 
-![Login](https://user-images.githubusercontent.com/49486947/167228064-9096e52f-a22e-4e36-b825-5be28f0283c8.jpg)
+![Login](https://cdn.discordapp.com/attachments/963186925722824794/986061410851233792/167228064-9096e52f-a22e-4e36-b825-5be28f0283c8.jpg)
 
 > به پایین بروید و نام کاربری و رمز عبوری را که می خواهید برای ورود به حساب ریوت گیمز خود استفاده کنید را وارد کنید
 
 ***
-![user & pass](https://user-images.githubusercontent.com/49486947/167228207-3617017f-56b1-42b2-aaa2-86195d7c9eb9.png)
+![user & pass](https://cdn.discordapp.com/attachments/963186925722824794/986061410570231938/167228207-3617017f-56b1-42b2-aaa2-86195d7c9eb9.png)
 
 > تنظیمات را ذخیره کنید و از این صفحه خارج شوید
 
